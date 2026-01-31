@@ -1,0 +1,168 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="ICMP Packet Diagram" id="packet-diagram">
+    <mxGraphModel dx="1434" dy="844" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Title -->
+        <mxCell id="title" value="ICMP Echo Request Packet: PC1 (18.53.0.10) → PC4 (85.37.0.10)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="40" width="600" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="subtitle" value="Packet captured at Router 1 (incoming on eth1 from WAN)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=2" vertex="1" parent="1">
+          <mxGeometry x="200" y="75" width="600" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- Ethernet Frame Header -->
+        <mxCell id="eth-frame" value="Ethernet Frame" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;fontStyle=1;align=center;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="120" y="130" width="760" height="530" as="geometry" />
+        </mxCell>
+        
+        <!-- Destination MAC -->
+        <mxCell id="dst-mac" value="Destination MAC Address" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="140" y="170" width="200" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="dst-mac-val" value="MAC of Router 1 eth1&#xa;(10.0.0.1 interface)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="140" y="210" width="200" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Source MAC -->
+        <mxCell id="src-mac" value="Source MAC Address" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="360" y="170" width="200" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="src-mac-val" value="MAC of Router 2 eth1&#xa;(10.0.0.2 interface)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="360" y="210" width="200" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- EtherType -->
+        <mxCell id="ethertype" value="EtherType" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="580" y="170" width="140" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="ethertype-val" value="0x0800 (IPv4)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=11;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="580" y="210" width="140" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- IP Packet -->
+        <mxCell id="ip-packet" value="IP Packet" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14;fontStyle=1;align=center;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="140" y="280" width="720" height="310" as="geometry" />
+        </mxCell>
+        
+        <!-- IP Header -->
+        <mxCell id="ip-header-label" value="IP Header (20 bytes)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=3" vertex="1" parent="1">
+          <mxGeometry x="150" y="300" width="150" height="20" as="geometry" />
+        </mxCell>
+        
+        <!-- IP Version/IHL -->
+        <mxCell id="ip-ver" value="Ver: 4, IHL: 5" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="160" y="330" width="120" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- IP TOS -->
+        <mxCell id="ip-tos" value="ToS: 0x00" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="290" y="330" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Total Length -->
+        <mxCell id="ip-len" value="Total Length: 84" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="400" y="330" width="130" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Identification -->
+        <mxCell id="ip-id" value="ID: 0x1234" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="540" y="330" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Flags/Fragment -->
+        <mxCell id="ip-flags" value="Flags: 0, Frag: 0" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="650" y="330" width="140" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- TTL -->
+        <mxCell id="ip-ttl" value="TTL: 63" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="160" y="370" width="100" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Protocol -->
+        <mxCell id="ip-proto" value="Protocol: 1 (ICMP)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="270" y="370" width="150" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Header Checksum -->
+        <mxCell id="ip-checksum" value="Checksum: 0xABCD" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="430" y="370" width="150" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Source IP -->
+        <mxCell id="src-ip" value="Source IP Address" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="160" y="420" width="200" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="src-ip-val" value="18.53.0.10 (PC1)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="160" y="450" width="200" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Destination IP -->
+        <mxCell id="dst-ip" value="Destination IP Address" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="380" y="420" width="200" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="dst-ip-val" value="85.37.0.10 (PC4)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="380" y="450" width="200" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- ICMP Message -->
+        <mxCell id="icmp-msg" value="ICMP Message" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14;fontStyle=1;align=center;verticalAlign=top;" vertex="1" parent="1">
+          <mxGeometry x="160" y="500" width="680" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- ICMP Type -->
+        <mxCell id="icmp-type" value="Type: 8&#xa;(Echo Request)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontSize=10;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="180" y="530" width="120" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- ICMP Code -->
+        <mxCell id="icmp-code" value="Code: 0" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="310" y="530" width="100" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- ICMP Checksum -->
+        <mxCell id="icmp-checksum" value="Checksum:&#xa;0x5678" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="420" y="530" width="100" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- ICMP ID -->
+        <mxCell id="icmp-id" value="Identifier:&#xa;0x0001" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="530" y="530" width="100" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- ICMP Seq -->
+        <mxCell id="icmp-seq" value="Sequence:&#xa;0x0001" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#b85450;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="640" y="530" width="100" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- FCS -->
+        <mxCell id="fcs" value="Frame Check Sequence (FCS)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="140" y="610" width="720" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- Packet Flow Scenario -->
+        <mxCell id="scenario-box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="680" width="760" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="scenario-title" value="Scenario: PC1 pings PC4" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="140" y="690" width="200" height="25" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="scenario-text" value="1. PC1 (18.53.0.10) sends ping to PC4 (85.37.0.10)&#xa;2. Packet arrives at Router 1 with PC1's MAC as source&#xa;3. Router 1 forwards to Router 2 via WAN - MAC addresses change to router interfaces&#xa;4. At Router 1 eth1 (captured here): Src MAC = R2-eth1, Dst MAC = R1-eth1&#xa;5. IP addresses remain unchanged throughout: Src IP = 18.53.0.10, Dst IP = 85.37.0.10&#xa;6. TTL decreases by 1 at each router hop (originally 64, now 63)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="140" y="720" width="720" height="70" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
